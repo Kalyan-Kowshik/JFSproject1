@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <form action="./login.html">
+        <h2>Personal Details</h2>
+
+        <label for="fn">First name:</label>
+        <input type="text" id="fn" required placeholder="enter your first name"> <br>
+
+        <label for="ln">Last name:</label>
+        <input type="text" id="ln" required placeholder="enter your last name"> <br>
+        
+        <label>DoB:</label>
+        <input type="date" required> <br>
+        
+        <label>Gender:</label> <br>
+        <input type="radio" id="m" name="gender">
+        <label for="m">Male</label> <br>
+        <input type="radio" id="f" name="gender">
+        <label for="f">Female</label>
+
+        <h2>Contact Information</h2> <br>
+
+        <label for="mail">Email:</label>
+        <input type="email" for="mail" required> <br>
+
+        <label for="phone">Phone No:</label>
+        <input type="tel" id="phone" required pattern="[0-9]{10}" placeholder="+91"> <br>
+
+        <label>Address:</label> <br>
+        <textarea></textarea>
+
+        <h2>Education Details</h2>
+
+        <label>Degree and Domain:</label>
+        <input type="text" required> <br>
+
+        <label>Name of the College/University:</label>
+        <input type="text" required> <br>
+
+        <label>Universal Registration Number:</label>
+        <input type="text" required> <br>
+
+        <label>Marks/Percentage</label>
+        <input type="text" required> <br>
+
+        <label>Year of Passout</label>
+        <input type="number" required> <br>
+        
+        <h2>Other Details</h2>
+        
+        <label>Photograph</label>
+        <input type="file"> <br>
+
+        <label>Signature</label>
+        <input type="file"> <br>
+
+        <label>Resume</label>
+        <input type="file"> <br>
+
+        <label>Choose the course you want to join:</label> <br>
+        <select>
+            <option value="">select</option>
+            <option value="JFS">JFS</option>
+            <option value="PFS">PFS</option>
+            <option value="Data Science">Data Science</option>
+        </select> <br>
+
+        <input type="submit" value="Register">
+    </form>
+</body>
+</html>
